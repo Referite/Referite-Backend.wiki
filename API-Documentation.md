@@ -37,3 +37,24 @@ return all schedule with temporary field of sport_status
         ]
 }
 ```
+## GET /api/schedule/sport
+return all sport
+```js
+{
+    "sport_list": [
+        {
+            "sport_id": 1,
+            "sport_name": "Football"
+        },
+        {
+            "sport_id": 2,
+            "sport_name": "Archery"
+        },
+        {
+            "sport_id": 3,
+            "sport_name": "Artistic Gymnastics"
+        },
+        ...
+        ]
+}
+```
