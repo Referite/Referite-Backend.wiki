@@ -1,5 +1,5 @@
 # Routes
-For production please change MONGO_URL in .env to the link provided in important things page column prod.
+For production please change MONGO_URL in .env to the link provided in important things page column prod.  
 For testing purpose please change MONGO_URL in .env to the link provided in important things page column dev.
 ## POST /api/schedule/add
 Add sport schedule into db
