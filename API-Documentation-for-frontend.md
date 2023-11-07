@@ -32,32 +32,32 @@ return all schedule with temporary field of sport_status
 {
     "schedule_list": [
         {
-            "datetime": "2021-10-10T00:00:00",
+            "datetime": "2024-07-24T00:00:00",
             "sport": [
                 {
-                    "_id": null,
-                    "revision_id": null,
-                    "sport_id": 2,
+                    "sport_id": 0,
+                    "sport_name": "Ceremonies",
+                    "sport_type": [],
+                    "sport_status": null
+                },
+                {
+                    "sport_id": 1,
                     "sport_name": "Archery",
+                    "sport_type": [],
+                    "sport_status": null
+                },
+                {
+                    "sport_id": 19,
+                    "sport_name": "Football",
                     "sport_type": [
                         {
-                            "_id": null,
-                            "revision_id": null,
-                            "type_id": 1,
-                            "type_name": "Individual",
-                            "status": "RECORDED"
-                        },
-                        {
-                            "_id": null,
-                            "revision_id": null,
-                            "type_id": 2,
-                            "type_name": "Team",
-                            "status": "RECORDED"
+                            "type_id": 0,
+                            "type_name": "0",
+                            "status": "COMPETITIVE"
                         }
                     ],
-                    "is_ceremonies": false,
-                    "sport_status": "RECORDED"
-                }
+                    "sport_status": "COMPETITIVE"
+                }, ...
             ]
         },
         ....
@@ -70,16 +70,24 @@ return all sport
 {
     "sport_list": [
         {
+            "sport_id": 0,
+            "sport_name": "Ceremonies",
+            "sport_icon": [svg path]
+        },
+        {
             "sport_id": 1,
             "sport_name": "Football"
+            "sport_icon": [svg path]
         },
         {
             "sport_id": 2,
             "sport_name": "Archery"
+            "sport_icon": [svg path]
         },
         {
             "sport_id": 3,
             "sport_name": "Artistic Gymnastics"
+            "sport_icon": [svg path]
         },
         ...
         ]
