@@ -104,30 +104,260 @@ Retrieve sport detail by sport ID and match it with schedule data.
         {
             "type_id": 1,
             "type_name": "Individual Men's",
-            "competition_date": "2024-07-27",
+            "status": "RECORDED",
             "participating_country_count": 40,
-            "participating_countries": [
-                "Mexico",
-                "Taiwan, Province of China",
-                "India",
-                "Egypt",
-                "Spain",
-                ...
+            "competition_date": "2024-08-04T00:00:00",
+            "participants": [
+                {
+                    "country": "United States",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "China",
+                    "medal": {
+                        "gold": 1,
+                        "silver": 0,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Bangladesh",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Belgium",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 1,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Taiwan, Province of China",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 1,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Egypt",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 1,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Mexico",
+                    "medal": {
+                        "gold": 1,
+                        "silver": 0,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Mongolia",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Poland",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Tunisia",
+                    "medal": {
+                        "gold": 2,
+                        "silver": 0,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Brazil",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Hungary",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 1,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Kazakhstan",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Japan",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "India",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Canada",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Viet Nam",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Malaysia",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Indonesia",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Netherlands",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Virgin Islands, U.S.",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 1,
+                        "bronze": 0
+                    }
+                },
+                {
+                    "country": "Slovenia",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Ukraine",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 0,
+                        "bronze": 1
+                    }
+                },
+                {
+                    "country": "Moldova, Republic of",
+                    "medal": {
+                        "gold": 0,
+                        "silver": 1,
+                        "bronze": 0
+                    }
+                }
             ]
-        },
+        }
+    ]
+}
+```
+### If status is "TROPHY"
+```js
+{
+    "sport_id": 1,
+    "sport_name": "Archery",
+    "sport_types": [
         {
             "type_id": 2,
             "type_name": "Individual Women's",
-            "competition_date": "2024-07-27",
+            "status": "TROPHY",
+            "competition_date": "2024-08-03T00:00:00",
             "participating_country_count": 38,
             "participating_countries": [
-                "Mexico",
-                "India",
-                "Chad",
-                ...
+                "Tunisian Republic",
+                "People's Republic of Bangladesh",
+                "Republic of Indonesia",
+                "Republic of India",
+                "Italian Republic",
+                "Ukraine",
+                "Arab Republic of Egypt",
+                "United Mexican States",
+                "Federal Republic of Germany",
+                "Hellenic Republic",
+                "Kingdom of Denmark",
+                "United States of America",
+                "French Republic",
+                "Republic of Moldova",
+                "Republic of Colombia",
+                "Malaysia",
+                "Kingdom of the Netherlands",
+                "Republic of Estonia",
+                "Canada",
+                "Republic of Ecuador",
+                "United Kingdom of Great Britain and Northern Ireland",
+                "Romania",
+                "Kingdom of Spain",
+                "Japan",
+                "Czech Republic",
+                "Mongolia",
+                "Kingdom of Bhutan",
+                "Socialist Republic of Vietnam",
+                "People's Republic of China",
+                "Slovak Republic",
+                "Russian Federation",
+                "Republic of Belarus",
+                "Kingdom of Sweden",
+                "Republic of Turkey",
+                "Republic of Chad",
+                "Republic of Poland",
+                "Commonwealth of Australia",
+                "Federative Republic of Brazil"
             ]
-        },
-        ...
+        }
     ]
 }
 ```
