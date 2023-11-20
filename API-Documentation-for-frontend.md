@@ -94,7 +94,7 @@ return all sport
 }
 ```
 # Record Route
-## GET /api/record/detail/{sport_id}
+## GET /api/record/detail/{date}/{sport_id}
 Retrieve sport detail by sport ID and match it with schedule data.
 ```js
 {
